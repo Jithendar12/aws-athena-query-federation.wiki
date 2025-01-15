@@ -9,7 +9,7 @@ Ensure that Java 17 is installed and configured with Maven.
 Before building the connector, you need to compile the parent modules
 - athena-federation-sdk
 - athena-federation-integ-test
-- athena-jdbc (required for JDBC-based connectors).
+- athena-jdbc (required for JDBC-based connectors)
 
 Run the following Maven command in each of the modules listed above<br>
 `mvn clean install`
